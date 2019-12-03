@@ -1,7 +1,6 @@
 # L5 Teammates
 
 ***
-***
 
 ## About Teammates
 ### 팀장
@@ -33,22 +32,16 @@ GitHub ID: RSuhyeon
 
 
 ***
-***
 
 ## How to Contribute
-
-***
 
 * Optimize algorithms that are already implemented
 * Use uncommon PL to implement algorithms
 * Use familiar PL to implement challenging algorithms
 
 ***
-***
 
 ## Roles
-
-***
 
 ### 문원준
 ### 윤상원
