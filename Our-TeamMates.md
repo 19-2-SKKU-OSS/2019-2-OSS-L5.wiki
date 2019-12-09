@@ -51,11 +51,11 @@ GitHub ID: RSuhyeon
 ### 문원준 : 
 * Develop Algorithms Using Familiar Languages(C, C++, Java) 
 
-*** AlphaBetaPruning, EdmondsCarp  etc...
+> AlphaBetaPruning, EdmondsCarp  etc...
 
 * Develop Algorithms Using Unfamiliar Languages(Kotlin, Ruby)
 
-*** Factorial etc...
+> Factorial etc...
 
 * Set up Static_page 
 * Make Wiki
@@ -74,11 +74,11 @@ GitHub ID: RSuhyeon
 ### 정노원 :
 * Develop Algorithms Using Familiar Languages(C, C++) 
 
-*** Shell sort etc...
+*** Shell sort, Union-Find  etc...
 
 * Develop Algorithms Using Unfamiliar Languages(Go)
 
-*** Shell sort etc...
+*** Shell sort, Factorial etc...
 
 * Set up Static_page 
 
