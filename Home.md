@@ -48,7 +48,7 @@ GitHub ID: RSuhyeon
 ## 선정 프로젝트 페이지
 [Algorithms (Original Project)](https://github.com/Thuva4/Algorithms)
 ## 정적 페이지
-[2019-2-SKKU-OSS-L5 TeamPage](https://github.com/)
+[2019-2-SKKU-OSS-L5 TeamPage](https://19-2-skku-oss.github.io/2019-2-OSS-L5/)
 
 
 Language | BrainFuck | C | C# | C++ | Crystal | Go | Haskell | Java | JavaScript | Kotlin | Perl | Python | Racket | Ruby | Rust | Scala | Swift|
