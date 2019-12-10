@@ -85,13 +85,13 @@ GitHub ID: RSuhyeon
 ### 이민성 :
 * Develop Algorithms Using Familiar Languages(C, C++, python) 
 
-> Coin Change Algorithms using Greedy algorithm
-> Longest Increasing Subsequence
+> Coin Change Algorithms using Greedy algorithm  
+> Longest Increasing Subsequence  
 > knapsack problem etc...
 
 * Develop Algorithms Using Unfamiliar Languages(Kotlin, Ruby)
 
-> knapsack problem etc... 
+> knapsack problem etc...   
 
 * Set up Static_page 
 
