@@ -53,7 +53,8 @@ GitHub ID: RSuhyeon
 ## 활동 내용
 
 * Already implemented algorithms: 👍
-* Algorithms we implemented: 🐶
+* Algorithms we implemented: 🐶  
+
 Language | BrainFuck | C | C# | C++ | Crystal | Go | Haskell | Java | JavaScript | Kotlin | Perl | Python | Racket | Ruby | Rust | Scala | Swift|
 ---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 AStar Search |   |   |   | :+1: |   |   |   |   |   |   |   | :+1: |   |   |   |   |  |
