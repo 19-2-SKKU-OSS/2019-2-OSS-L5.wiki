@@ -59,7 +59,7 @@ GitHub ID: RSuhyeon
 > Factorial etc...
 
 * Set up Static_page 
-* Make Wiki
+* Make Wiki  
     
 ### 윤상원 :
 * Develop Algorithms Using Familiar Languages(C, C++, Java) 
@@ -70,7 +70,7 @@ GitHub ID: RSuhyeon
 
 > Counting Sort etc...
 
-* Set up Static_page 
+* Set up Static_page  
 
 ### 정노원 :
 * Develop Algorithms Using Familiar Languages(C, C++) 
@@ -83,7 +83,7 @@ GitHub ID: RSuhyeon
 > Shell sort  
 > Factorial etc...
 
-* Set up Static_page 
+* Set up Static_page  
 
 ### 이민성 :
 * Develop Algorithms Using Familiar Languages(C, C++, python) 
@@ -96,7 +96,7 @@ GitHub ID: RSuhyeon
 
 > knapsack problem etc...   
 
-* Set up Static_page 
+* Set up Static_page  
 
 ### 류수현 :
 * Develop Algorithms Using Familiar Languages(C, Java) 
