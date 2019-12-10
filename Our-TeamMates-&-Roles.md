@@ -108,3 +108,66 @@ GitHub ID: RSuhyeon
 > Factorial etc...
 
 * Set up Static_page 
+
+***
+
+***
+
+문원준
+* C++ 
+AlphaBetaPruning
+EdmondsKarp
+Factorial - optimize with tail recursion
+ErrorBackPropagation
+
+* C
+BellmanFord
+Dijkstra
+DynamicProgramming
+
+* Kotlin 
+Factorial
+
+* Python
+Kruskal
+
+* JS
+Factorial
+
+윤상원
+* C++
+Counting Sort
+
+* Kotlin
+Counting Sort
+Merge Sort
+Bubble Sort
+
+정노원
+* C
+Shell sort
+Union find
+
+* GO
+shell sort
+factorial
+
+이민성
+* C
+LIS
+Coin change
+Knapsack
+Longest path
+
+* Kotlin
+knapsack
+
+류수현
+* C
+count sort
+
+* Javascript
+Fibonacci
+
+* Python 
+Fibonacci
