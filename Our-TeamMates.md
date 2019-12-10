@@ -49,11 +49,11 @@ GitHub ID: RSuhyeon
 ## Roles
 
 ### 문원준 : 
-* Develop Algorithms Using Familiar Languages(C, C++, Java) 
+* Develop Algorithms Using Familiar Languages(C, C++, Java, Python) 
 
 > AlphaBetaPruning, EdmondsCarp  etc...
 
-* Develop Algorithms Using Unfamiliar Languages(Kotlin, Ruby)
+* Develop Algorithms Using Unfamiliar Languages(Kotlin, JS)
 
 > Factorial etc...
 
