@@ -115,59 +115,62 @@ GitHub ID: RSuhyeon
 
 문원준
 * C++ 
-AlphaBetaPruning
-EdmondsKarp
-Factorial - optimize with tail recursion
-ErrorBackPropagation
+1. AlphaBetaPruning
+2. EdmondsKarp
+3. Factorial - optimize with tail recursion
+4. ErrorBackPropagation
 
 * C
-BellmanFord
-Dijkstra
-DynamicProgramming
+1. BellmanFord
+2. Dijkstra
+3. DynamicProgramming
 
 * Kotlin 
-Factorial
+1. Factorial
+2. BFS
+3. Bubble Sort
+4. Longest Increasing Subsequence
 
 * Python
-Kruskal
+1. Kruskal
 
 * JS
-Factorial
+1. Factorial
 
 윤상원
 * C++
-Counting Sort
+1. Counting Sort
 
 * Kotlin
-Counting Sort
-Merge Sort
-Bubble Sort
+1. Counting Sort
+2. Merge Sort
+3. Bubble Sort
 
 정노원
 * C
-Shell sort
-Union find
+1. Shell sort
+2. Union find
 
 * GO
-shell sort
-factorial
+1. shell sort
+2. factorial
 
 이민성
 * C
-LIS
-Coin change
+1. LIS
+2. Coin change
 Knapsack
-Longest path
+1. Longest path
 
 * Kotlin
-knapsack
+1. knapsack
 
 류수현
 * C
-count sort
+1. count sort
 
 * Javascript
-Fibonacci
+1. Fibonacci
 
 * Python 
-Fibonacci
+1. Fibonacci
