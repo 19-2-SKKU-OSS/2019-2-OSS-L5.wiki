@@ -50,7 +50,7 @@ GitHub ID: RSuhyeon
 ## 정적 페이지
 [2019-2-SKKU-OSS-L5 TeamPage](https://19-2-skku-oss.github.io/2019-2-OSS-L5/)
 
-
+## 활동 내용
 Language | BrainFuck | C | C# | C++ | Crystal | Go | Haskell | Java | JavaScript | Kotlin | Perl | Python | Racket | Ruby | Rust | Scala | Swift|
 ---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 AStar Search |   |   |   | :+1: |   |   |   |   |   |   |   | :+1: |   |   |   |   |  |
