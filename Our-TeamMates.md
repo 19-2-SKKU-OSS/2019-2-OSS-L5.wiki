@@ -51,7 +51,8 @@ GitHub ID: RSuhyeon
 ### 문원준 : 
 * Develop Algorithms Using Familiar Languages(C, C++, Java, Python) 
 
-> AlphaBetaPruning, EdmondsCarp  etc...
+> AlphaBetaPruning  
+> EdmondsCarp  etc...
 
 * Develop Algorithms Using Unfamiliar Languages(Kotlin, JS)
 
@@ -74,11 +75,13 @@ GitHub ID: RSuhyeon
 ### 정노원 :
 * Develop Algorithms Using Familiar Languages(C, C++) 
 
-> Shell sort, Union-Find  etc...
+> Shell sort  
+> Union-Find  etc...
 
 * Develop Algorithms Using Unfamiliar Languages(Go)
 
-> Shell sort, Factorial etc...
+> Shell sort  
+> Factorial etc...
 
 * Set up Static_page 
 
@@ -98,7 +101,7 @@ GitHub ID: RSuhyeon
 ### 류수현 :
 * Develop Algorithms Using Familiar Languages(C, Java) 
 
-> Counting Sort - C, Java   etc...
+> Counting Sort - C & Java   etc...
 
 * Develop Algorithms Using Unfamiliar Languages(JavaScript, Python)
 
