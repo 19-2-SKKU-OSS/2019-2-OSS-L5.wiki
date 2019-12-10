@@ -63,7 +63,7 @@ Bloom Filter |   |   |   |   |   |   |   |   |   |   |   | :+1: |   |   |   |   
 Borweins Algorithm |   |   |   | :+1: |   |   |   | :+1: |   |   |   | :+1: |   |   |   |   |  |
 Bubble Sort | :+1: | :+1: | :+1: | :+1: |   | :+1: |   | :+1: | :+1: |   | :+1: | :+1: |   | :+1: | :+1: | :+1: | :+1:|
 Cocktail Sort |   |   |   | :+1: |   |   |   |   |   |   |   |   |   |   |   |   |  |
-Coin Change |   |   |   | :+1: |   |   |   |   |   |   |   |   |   |   |   |   |  |
+Coin Change |   |   | :dog: | :+1: |   |   |   |   | :dog: |   |   |   |   |   |   |   |  |
 Conjugate Gradient |   |   |   | :+1: |   |   |   |   |   |   |   | :+1: |   |   |   |   |  |
 Connected Component Labeling |   | :+1: |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  |
 Count Sort |   |   |   |   |   |   |   |   |   |   |   | :+1: |   |   |   |   |  |
@@ -94,14 +94,14 @@ Histogram Equalization |   |   |   |   |   |   |   | :+1: |   |   |   |   |   | 
 Insertion Sort |   | :+1: | :+1: | :+1: |   | :+1: |   | :+1: | :+1: | :+1: |   | :+1: |   | :+1: | :+1: | :+1: | :+1:|
 Johnson Algorithm |   |   |   | :+1: |   |   |   |   |   |   |   | :+1: |   |   |   |   |  |
 Kadanes |   | :+1: | :+1: | :+1: |   | :+1: |   | :+1: | :+1: |   |   | :+1: |   |   |   |   |  |
-Knapsack |   | :+1: |   |   |   |   |   | :+1: |   |   |   |   |   |   |   |   |  |
+Knapsack |   | :+1: | :dog: |   |   |   |   | :+1: | :dog: |   |   |   |   |   |   |   |  |
 Knuth Morris Prath |   |   |   | :+1: |   |   |   | :+1: |   |   |   | :+1: |   |   |   |   |  |
 Kruskals Algorithm |   |   |   | :+1: |   |   |   | :+1: |   |   |   |   |   |   |   |   |  |
 Leaky Bucket |   | :+1: |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  |
 Linear Search |   | :+1: | :+1: | :+1: |   | :+1: |   | :+1: | :+1: | :+1: | :+1: | :+1: | :+1: |   | :+1: | :+1: | :+1:|
 Longest Bitonic Subsequence |   |   |   | :+1: |   |   |   |   |   |   |   |   |   |   |   |   |  |
 Longest Common Subsequence |   | :+1: |   | :+1: |   |   |   | :+1: |   |   |   | :+1: |   | :+1: |   |   |  |
-Longest Increasing Subsequence |   |   |   | :+1: |   |   |   | :+1: | :+1: |   |   | :+1: |   |   |   |   |  |
+Longest Increasing Subsequence |   |   | :dog: | :+1: |   |   |   | :+1: | :+1: |   |   | :+1: |   |   |   |   |  |
 Longest Path |   |   |   | :+1: |   |   |   |   |   |   |   | :+1: |   |   |   |   |  |
 Longest Subset Zero Sum |   |   |   | :+1: |   |   |   |   |   |   |   |   |   |   |   |   |  |
 Matrix Exponentiation |   |   |   | :+1: |   |   |   |   |   |   |   |   |   |   |   |   |  |
