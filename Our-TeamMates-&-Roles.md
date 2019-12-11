@@ -95,7 +95,8 @@ GitHub ID: RSuhyeon
 
 * Develop Algorithms Using Unfamiliar Languages(Kotlin, Ruby)
 
-> knapsack problem etc...   
+> knapsack problem  
+> swap etc...   
 
 * Set up Static_page  
 
