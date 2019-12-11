@@ -162,8 +162,9 @@ GitHub ID: RSuhyeon
 * C
 1. LIS
 2. Coin change
-Knapsack
-1. Longest path
+3. Knapsack
+4. Longest path
+5. Dynamic Programming for several problem
 
 * Kotlin
 1. knapsack
