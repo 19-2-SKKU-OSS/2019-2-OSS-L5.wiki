@@ -90,7 +90,7 @@ GitHub ID: RSuhyeon
 
 > Coin Change Algorithms using Greedy algorithm  
 > Longest Increasing Subsequence  
-> knapsack problem etc...
+> knapsack problem and fractional knapsack problem etc...
 
 * Develop Algorithms Using Unfamiliar Languages(Kotlin, Ruby)
 
