@@ -130,6 +130,8 @@ GitHub ID: RSuhyeon
 2. BFS
 3. Bubble Sort
 4. Longest Increasing Subsequence
+5. DFS
+6. FloydWarshall
 
 * Python
 1. Kruskal
