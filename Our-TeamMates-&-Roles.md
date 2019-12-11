@@ -96,8 +96,8 @@ GitHub ID: RSuhyeon
 * Develop Algorithms Using Unfamiliar Languages(Kotlin, Ruby)
 
 > knapsack problem  
-> swap etc...   
-
+> swap   
+> selection sort etc...  
 * Set up Static_page  
 
 ### 류수현 :
@@ -168,7 +168,8 @@ GitHub ID: RSuhyeon
 5. Dynamic Programming for several problem
 
 * Kotlin
-1. knapsack
+1. swap
+2. selection sort
 
 류수현
 * C
