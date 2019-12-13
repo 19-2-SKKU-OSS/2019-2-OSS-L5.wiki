@@ -98,7 +98,8 @@ GitHub ID: RSuhyeon
 
 > swap   
 > selection sort  
-> depth first search etc...  
+> depth first search  
+> cycle sort etc...  
 * Set up Static_page  
 
 ### 류수현 :
