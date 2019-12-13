@@ -70,7 +70,7 @@ Cocktail Sort |   |   |   | :+1: |   |   |   |   |   |   |   |   |   |   |   |  
 Coin Change |   |   | :dog: | :+1: |   |   |   |   | :dog: |   |   |   |   |   |   |   |  |
 Conjugate Gradient |   |   |   | :+1: |   |   |   |   |   |   |   | :+1: |   |   |   |   |  |
 Connected Component Labeling |   | :+1: |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  |
-Count Sort |   |   |   | :dog: |   |   |   |   |   |   |   | :+1: |   |   |   |   |  |
+Count Sort |   |   |   | :dog: |   |   |   |   |   | :dog: |   | :+1: |   |   |   |   |  |
 Counting Inversions |   |   |   | :+1: |   | :+1: |   | :+1: |   |   |   |   |   |   |   |   |  |
 Counting Sort |   |   |   | :+1: |   |   |   | :+1: | :+1: |   |   | :+1: |   | :+1: |   |   | :+1:|
 Cycle Sort |   |   |   | :+1: |   |   |   | :+1: |   |   |   | :+1: |   |   |   |   |  |
