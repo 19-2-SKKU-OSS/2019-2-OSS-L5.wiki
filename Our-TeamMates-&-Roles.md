@@ -168,15 +168,19 @@ GitHub ID: RSuhyeon
 
 이민성
 * C
-1. LIS
-2. Coin change
-3. Knapsack
-4. Longest path
-5. Dynamic Programming for several problem
+1. Coin change
+2. Knapsack
+3. Longest Increasing Subsequence  
+4. Dynamic Programming for several problem
 
 * Kotlin
 1. swap
 2. selection sort
+
+* C#
+1. swap   
+2. depth first search  
+3. cycle sort
 
 류수현
 * C
