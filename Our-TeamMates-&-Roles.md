@@ -91,7 +91,8 @@ GitHub ID: RSuhyeon
 > Coin Change Algorithms using Greedy algorithm  
 > Longest Increasing Subsequence  
 > knapsack problem and fractional knapsack problem  
-> Dynamic Programming for knapsack etc...  
+> Dynamic Programming for knapsack  
+> Cycle Sort etc...  
 
 * Develop Algorithms Using Unfamiliar Languages(Kotlin, C#)
 
