@@ -44,6 +44,7 @@ GitHub ID: RSuhyeon
 * 익숙한 언어로 새로운 알고리즘 구현
 * 구현된 코드보다 최적화 된 코드를 구상하며 수정
 * 새로운 언어를 이용한 알고리즘 복습 및 구현
+* 구현한 알고리즘에 한국어 주석 삽입
 
 ## 선정 프로젝트 페이지
 [Algorithms (Original Project)](https://github.com/Thuva4/Algorithms)
